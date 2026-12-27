@@ -1,4 +1,4 @@
-# Esp32Wares
+# esp32Wares
 
 ESP32 projects in one repo. Each project has its own `PLAN.md`: read it before working on that project and keep it up to date.
 
